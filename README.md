@@ -1,2 +1,0 @@
-# Gd-menu
-For geode
