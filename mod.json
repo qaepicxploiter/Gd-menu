@@ -1,8 +1,8 @@
 {
 	"geode": "4.0.0",
 	"gd": {
-		"win": "2.2074",
-		"android": "2.2074"
+		"win": "2.209",
+		"android": "2.209"
 	},
 	"version": "v1.0.0",
 	"id": "radya.gd_menu",
